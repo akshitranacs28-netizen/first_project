@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Live Dashboard</title>
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dynamic background elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <div class="dashboard-container">
+        <!-- Main glassmorphic card -->
+        <main class="glass-card">
+            <!-- Header status badge -->
+            <div class="status-badge">
+                <span class="pulse-dot"></span>
+                <span class="badge-text">LIVE DASHBOARD</span>
+            </div>
+
+            <!-- Clock wrapper -->
+            <div class="clock-section">
+                <div id="clock-display" class="time-text">00:00:00</div>
+                <div id="ampm-display" class="ampm-text">AM</div>
+            </div>
+
+            <!-- Date & Timezone section -->
+            <div class="date-section">
+                <div id="date-display" class="date-text">Loading date...</div>
+                <div id="timezone-display" class="timezone-text">Loading timezone...</div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- Interactive Greeting section -->
+            <div class="interactive-section">
+                <button id="greet-btn" class="glow-button">
+                    <span class="btn-content">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        Say Hello
+                    </span>
+                    <span class="btn-glow"></span>
+                </button>
+
+                <!-- Container for greeting text -->
+                <div id="greeting-container" class="greeting-container hidden">
+                    <div class="greeting-card">
+                        <p id="greeting-text" class="greeting-text"></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Main javascript file -->
+    <script src="script.js"></script>
+</body>
+</html>
